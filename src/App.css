@@ -1,0 +1,151 @@
+.page {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+/* ── Hero ── */
+.hero {
+  margin-bottom: 64px;
+}
+
+.hero__avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #e5e5e5;
+  margin-bottom: 20px;
+  object-fit: cover;
+}
+
+.hero__name {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 6px;
+}
+
+.hero__title {
+  font-size: 1rem;
+  color: #666666;
+  margin-bottom: 16px;
+}
+
+.hero__bio {
+  font-size: 1rem;
+  color: #444444;
+  max-width: 480px;
+  line-height: 1.75;
+}
+
+/* ── Social Links ── */
+.social {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 64px;
+}
+
+.social__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  color: #444444;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.social__link:hover {
+  border-color: #111111;
+  color: #111111;
+}
+
+.social__icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* ── Skills ── */
+.section {
+  margin-bottom: 64px;
+}
+
+.section__title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #999999;
+  margin-bottom: 16px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill {
+  padding: 4px 12px;
+  background: #f5f5f5;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  color: #333333;
+}
+
+/* ── Projects ── */
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.project {
+  padding: 20px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  transition: border-color 0.15s;
+}
+
+.project:hover {
+  border-color: #bbbbbb;
+}
+
+.project__name {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.project__desc {
+  font-size: 0.875rem;
+  color: #666666;
+  line-height: 1.6;
+}
+
+.project__tags {
+  display: flex;
+  gap: 6px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.project__tag {
+  font-size: 0.75rem;
+  color: #888888;
+  background: #f5f5f5;
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+/* ── Footer ── */
+.footer {
+  margin-top: 80px;
+  padding-top: 24px;
+  border-top: 1px solid #e5e5e5;
+  font-size: 0.8rem;
+  color: #aaaaaa;
+}
